@@ -1,6 +1,7 @@
+
 # Hey, I'm Selim 👋
 
-**Frontend Developer · React · TypeScript**
+### Frontend Developer · React · TypeScript
 
 I build modern web applications with a focus on maintainable architecture, user experience and performance.
 
@@ -8,11 +9,22 @@ Currently expanding my knowledge of backend development with Node.js and explori
 
 ---
 
-### `> tech_stack`
+### 🛠 Tech Stack
+
+**Frontend & Web**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=react,ts,nextjs,vue,js,tailwind" />
+  <img src="https://skillicons.dev/icons?i=react,ts,nextjs,vue,astro,js,tailwind" />
 </p>
+
+**Mobile Development**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=reactnative,expo" />
+</p>
+
+**Backend & Tools**
+
 <p align="left">
   <img src="https://skillicons.dev/icons?i=nodejs,express,git,github,docker,figma" />
 </p>
@@ -33,7 +45,7 @@ Currently expanding my knowledge of backend development with Node.js and explori
 ### `> github_stats`
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sgandymov&show_icons=true&hide_border=true&hide_title=true&theme=transparent" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sgandymov&show_icons=true&hide_title=true&hide_border=true&theme=transparent" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sgandymov&layout=compact&hide_border=true&theme=transparent" />
 </p>
 
