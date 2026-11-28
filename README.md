@@ -20,8 +20,8 @@ Currently exploring backend development with Node.js and expanding my skills acr
 **Mobile Development**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=react" alt="React" />
-  <img src="https://img.shields.io/badge/Expo-000020?style=flat&logo=expo&logoColor=white" alt="Expo" />
+  <img src="https://skillicons.dev/icons?i=react" alt="React Native" />
+  <img src="https://cdn.simpleicons.org/expo/FFFFFF" width="48" height="48" alt="Expo" />
 </p>
 
 **Backend & Tools**
@@ -36,7 +36,7 @@ Currently exploring backend development with Node.js and expanding my skills acr
 
 - ⚛️ Build modern frontend applications with React and TypeScript
 - 🏗️ Develop scalable applications using Feature-Sliced Design
-- 📱 Explore mobile development with React Native and Expo
+- 📱 Build mobile applications with React Native and Expo
 - 🎨 Focus on UI/UX, responsive design and performance
 - 🔌 Work with APIs and modern development tools
 - 🌱 Currently learning Node.js and backend development
