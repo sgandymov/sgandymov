@@ -1,34 +1,56 @@
-<h1 align="center">Hi 👋, I'm Selim</h1>
-<h3 align="center">I'm a front-end developer from Turkmenistan.</h3>
+# Hey, I'm Selim 👋
 
-💻 **Frontend Developer**
+**Frontend Developer · React · TypeScript**
 
----
+I build modern web applications with a focus on maintainable architecture, user experience and performance.
 
-### 🚀 About Me
-- 💡 Passionate about building **modern, user-friendly interfaces**
-- 🧠 Focused on improving **frontend architecture**
-- ✈️ Interested in **interactive maps, animations, and data visualization**
+Currently expanding my knowledge of backend development with Node.js and exploring full-stack development.
 
 ---
 
-### 🛠️ Tech Stack
-<div>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,redux,vite,tailwind,figma,git,github" />
-</div>
-<br/>
-<div>
-  <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" />
-  <img src="https://img.shields.io/badge/React_Hook_Form-EC5990?style=for-the-badge&logo=reacthookform&logoColor=white" />
-  <img src="https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white" />
-  <img src="https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white" />
-  <img src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ant_Design-0170FE?style=for-the-badge&logo=antdesign&logoColor=white" />
-</div>
+### `> tech_stack`
 
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,ts,nextjs,vue,js,tailwind" />
+</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,git,github,docker,figma" />
+</p>
 
-### 🌐 Connect With Me
-- 📧 **Email:** gandymovselim@gmail.com
-- 💼 **LinkedIn:** [www.linkedin.com/in/selim-gandymov-44a684349](https://www.linkedin.com/in/selim-gandymov-44a684349)
+---
 
+### `> what_i_do`
 
+- ⚛️ Build modern frontend applications with React and TypeScript
+- 🏗️ Work with scalable architectures and Feature-Sliced Design
+- 🎨 Care about UI/UX, accessibility and responsive interfaces
+- 🔌 Integrate APIs and manage application state
+- 🌱 Learn Node.js and backend development
+- 🤝 Explore open-source contributions
+
+---
+
+### `> github_stats`
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sgandymov&show_icons=true&hide_border=true&hide_title=true&theme=transparent" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sgandymov&layout=compact&hide_border=true&theme=transparent" />
+</p>
+
+<p align="center">
+  <img width="90%" src="https://streak-stats.demolab.com?user=sgandymov&hide_border=true&theme=transparent" />
+</p>
+
+---
+
+### `> find_me`
+
+<p align="left">
+  <a href="https://github.com/sgandymov">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <sub>Code · Learn · Build · Repeat</sub>
+</p>
