@@ -44,19 +44,6 @@ Currently exploring backend development with Node.js and expanding my skills acr
 
 ---
 
-### `> github_stats`
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sgandymov&show_icons=true&hide_title=true&hide_border=true&theme=transparent" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sgandymov&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img width="90%" src="https://streak-stats.demolab.com?user=sgandymov&hide_border=true&theme=transparent" alt="GitHub streak" />
-</p>
-
----
-
 ### `> connect_with_me`
 
 <p align="left">
